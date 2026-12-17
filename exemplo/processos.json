@@ -1,0 +1,36 @@
+{
+  "processes": [
+    {
+      "name": "Cutting",
+      "inspected": 12000,
+      "defects": 36,
+      "reworked": 24,
+      "overdueActions": 0,
+      "targetPpm": 3000
+    },
+    {
+      "name": "Welding",
+      "inspected": 9800,
+      "defects": 88,
+      "reworked": 61,
+      "overdueActions": 2,
+      "targetPpm": 3000
+    },
+    {
+      "name": "Painting",
+      "inspected": 8600,
+      "defects": 54,
+      "reworked": 40,
+      "overdueActions": 1,
+      "targetPpm": 2500
+    },
+    {
+      "name": "Assembly",
+      "inspected": 15000,
+      "defects": 30,
+      "reworked": 18,
+      "overdueActions": 0,
+      "targetPpm": 2000
+    }
+  ]
+}
